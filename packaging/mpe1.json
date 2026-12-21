@@ -1,0 +1,53 @@
+{
+  "name": "Smart Playlists",
+  "id": "bfcf9723-eea1-4eb7-bf56-4bd4f076b9e2",
+  "version": [
+    1,
+    1,
+    4,
+    999
+  ],
+  "author": "Fabien44; MediaPortal 1.39 compatibility package by gheitmann",
+  "homepage": "https://github.com/gheitmann/SmartPlaylists",
+  "forum_page": "https://forum.team-mediaportal.com/",
+  "description": "Smart Playlists for MediaPortal 1.39",
+  "release_date": "2026-12-21T00:00:00",
+  "files": [
+    {
+      "local": "tools/SmartPlaylists.dll",
+      "dest": "%Plugins%\\Windows\\SmartPlaylists.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\smartpl_pkg\\Installer{CopyFile}\\{bc3070ff-9b9d-4b10-ba2d-a60052dd4165}-SmartPlaylists.xml",
+      "dest": "%Skin%\\DefaultWide\\SmartPlaylists.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\smartpl_pkg\\Installer{CopyFile}\\{7796ee7a-a2b7-4e66-b110-ecac66fc7637}-SmartPlaylists.xml",
+      "dest": "%Skin%\\Default\\SmartPlaylists.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\smartpl_pkg\\Installer{CopyFile}\\{69f4b95c-00de-42b3-9351-ef7fdff23ab8}-SmartPlaylists.xml",
+      "dest": "%Skin%\\Titan\\SmartPlaylists.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\smartpl_pkg\\Installer{CopyFile}\\{4464dad5-e574-4118-a1a9-5a3ed3b5caca}-mysmartplaylist.hiddenmenu.xml",
+      "dest": "%Skin%\\Titan\\mysmartplaylist.hiddenmenu.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\smartpl_pkg\\Installer{CopyFile}\\{bc3070ff-9b9d-4b10-ba2d-a60052dd4165}-SmartPlaylists.xml",
+      "dest": "%Skin%\\DefaultWide\\SmartPlaylists.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\smartpl_pkg\\Installer{CopyFile}\\{7796ee7a-a2b7-4e66-b110-ecac66fc7637}-SmartPlaylists.xml",
+      "dest": "%Skin%\\Default\\SmartPlaylists.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\smartpl_pkg\\Installer{CopyFile}\\{69f4b95c-00de-42b3-9351-ef7fdff23ab8}-SmartPlaylists.xml",
+      "dest": "%Skin%\\Titan\\SmartPlaylists.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\smartpl_pkg\\Installer{CopyFile}\\{4464dad5-e574-4118-a1a9-5a3ed3b5caca}-mysmartplaylist.hiddenmenu.xml",
+      "dest": "%Skin%\\Titan\\mysmartplaylist.hiddenmenu.xml"
+    }
+  ]
+}
